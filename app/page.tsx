@@ -23,7 +23,7 @@ export default function Home() {
                   : 'hover:bg-green-700'
               }`}
             >
-              🗺️ Map
+              🗺️ Mapp
             </button>
             <button
               onClick={() => setActiveTab('impact')}
